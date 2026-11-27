@@ -1,0 +1,6 @@
+{
+  "name": "Litho - Build With Light",
+  "description": "LITHO is an architecture-visualisation studio shaping spatial stories with a 60,000-particle WebGL light sculpture, architectural craft, and digital cinema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
